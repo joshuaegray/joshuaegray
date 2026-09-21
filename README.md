@@ -1,20 +1,21 @@
 ## Hi, I'm Josh 👋
 
-I'm a third-year Computer Science major at the University of California, Santa Barbara graduating Fall 2027 with a strong interest in software engineering and computer architecture. I enjoy building systems from the ground up, having worked on full-stack applications, backend systems, and processor emulators.
+I'm a computer science major at the University of California, Santa Barbara with extensive software engineering experience across the stack, ranging from low-level computer architecture research to agentic AI systems.
 
+I'm currently working as a software engineer at IBM for a fall internship, where I'm working on watsonX Orchestrate, IBM's enterprise AI Agent development platform.
 
-Right now, I'm working as a Software Engineering Intern at UCSB, where I'm designing and building a [FAIR-compliance pipeline](https://github.com/UCSB-Library-Research-Data-Services/metadata-checker) to assess metadata quality for datasets published on Dataverse, UCSB's institutional academic repository system.
+With a strong background in foundational computer science and software engineering principles, I have the ability to learn and adapt quickly to new challenges.
 
-I'm also working as a Computer Architecture Researcher in the UCSB ArchLab with Professor Balkind. My research specifically focuses on hardware accelerators and the optimizations designed for their unique microarchitectures. We've implemented an ISA for OpenTPU as well as a generalized systolic-array optimization into Professor Balkind's new ISA-design framework [Isacomp](https://github.com/isacomp-project/isacomp).
+I'm driven by technical rigor and enjoy collaborating with curious people to tackle hard problems. Always open to new challenges. Feel free to reach out!
+
 
 LinkedIn: https://www.linkedin.com/in/joshuaegray/
-Personal Website: https://joshuaegray.github.io/
 
 ## Experience
 
-- Software Development Intern @ IBM (Incoming Fall 2026)
-- Software Engineering Intern @ UCSB Library Research Data Services (Spring 2026-Present)
-- Computer Architecture Researcher @ UCSB ArchLab (Fall 2025-Spring 2026)
+- Software Development Intern @ IBM (September 2026-Present)
+- Software Engineering Intern @ UCSB Library Research Data Services (April 2026-August 2026)
+- Computer Architecture Researcher @ UCSB ArchLab (September 2025-June 2026)
 - Full Stack Software Engineering Intern @ ConstructWise (Summer 2025)
 - Frontend Developer + HCI Researcher @ Humanity Unleashed (Fall 2024)
 
