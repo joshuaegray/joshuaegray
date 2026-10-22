@@ -44,14 +44,9 @@ Implemented a 5-stage pipelined MIPS processor using PyRTL, including pipeline r
 
 ### FAIR Compliance Metadata Checker | UCSB Library Research Data Services
 
-Building a production-level metadata validation tool for Dataverse, UCSB's 10+ petabyte institutional repository
+Automatic metadata validation tool for Dataverse, UCSB's 10+ petabyte institutional repository
 - [Repo](https://github.com/UCSB-Library-Research-Data-Services/metadata-checker)
-- Cut metadata processing time by 76% by designing a SQLite caching layer to avoid redundant API calls
-- Architected a modular YAML-configurable translation engine mapping JSON metadata to DataCite XML,
-eliminating hardcoded logic and enabling scalability with zero code changes
-- Built a FastAPI/Jinja2 backend serving real-time validation reports using async httpx calls to keep request
-handling non-blocking
-- Secured Dataverse's external tool integration callback protocol using base64-encoded, scoped signed URLs to avoid direct handling of API credentials
+- Built for UCSB Library and Research Data Services
 
 ### Two-Tier E-Commerce & Inventory System | CS174A
 
